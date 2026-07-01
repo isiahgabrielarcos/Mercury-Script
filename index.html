@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MercuryScript Lexical Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;800&display=swap" rel="stylesheet">
+
+<body>
+
+    <header>
+        <div class="logo-section">
+            <img src="images/Logo.png" alt="Mercury-Swift Logo" class="logo-img">
+
+        </div>
+        <div class="group-info">
+            Group 2 | BSCS 3-3
+        </div>
+    </header>
+
+    <div class="main-container">
+        
+        <section class="panel">
+            <div class="control-row">
+                <span class="label-text">Input Sample Code:</span>
+                <div style="display: flex; gap: 10px;"></div>
+                <button class="btn-clear-input">CLEAR</button>
+                <button class="btn-run">RUN</button>
+            </div>
+            <div class="code-container">
+                <textarea placeholder="Type your code here..."></textarea>
+            </div>
+        </section>
+
+        <div class="divider"></div>
+
+        <section class="panel">
+            <div class="control-row">
+                <span class="label-text">Output:</span>
+                    <div style="display: flex; gap: 10px;"></div>
+                    <button class="btn-clear-output" style="display: none;">CLEAR TABLE</button>
+                    <button class="btn-export-csv">EXPORT CSV</button>
+                    <button class="btn-export-pdf">EXPORT PDF</button>
+            </div>
+            
+            <div class="output-container">
+                <div class="table-header">
+                    <div class="th-ln">LN</div>
+                    <div class="th-lex">Lexeme</div>
+                    <div class="th-tok">Token</div>
+                </div>
+                <div class="table-body">
+                    </div>
+            </div>
+        </section>
+
+    </div>
+
+    <script src="lexer.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
+    
+    <script src="app.js"></script>
+
+</body>
+</html>
